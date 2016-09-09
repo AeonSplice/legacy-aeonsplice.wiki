@@ -1,0 +1,3 @@
+Individual ships will be highly customizable, with presets provided for multiple fleet doctrines. Default cosmetics will consist of a name for each ship, and hull paint in primary/secondary colors based on the player's preferences. (The user can set overall primary/secondary color scheme, and said scheme will be represented in-game via ship coloring.)
+
+Initial fleet formation will be customizable before hand into different formations created by the player. The default formation will be a line abreast formation with highest class ships at the center, to lowest class ships at the edges.
