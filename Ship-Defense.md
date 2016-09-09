@@ -1,0 +1,1 @@
+Defenses will have multiple approaches, with a focus on: maneuverability, point defense turrets, armor, shields, or any combination thereof.
