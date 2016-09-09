@@ -7,6 +7,7 @@
 * [[Fleet Customization]]
 * [[Ship Offense]]
 * [[Ship Defense]]
+* [[Game Mechanics Ideas]]
 
 **Contributing**
 * [[Joining the Team]]
